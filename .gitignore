@@ -1,0 +1,13 @@
+# ridge-works-stack local ignores (22e8c4)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+*.log
+.mypy_cache/
+.ruff_cache/
