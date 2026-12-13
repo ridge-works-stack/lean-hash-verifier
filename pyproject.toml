@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lean-hash-verifier"
+version = "0.2.0"
+description = "Lightweight Python CLI utility (22e8c4) for hash verifier with clean stdout formatting."
+authors = [{ name = "ridge-works-stack" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+hash-verifier = "hash_verifier.cli:main"
